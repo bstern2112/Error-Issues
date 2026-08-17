@@ -1,4 +1,0 @@
-If your files are Vault-managed, saving in Inventor triggers a local save and often a Vault sync/check-in behind the scenes. Vault admins commonly configure mandatory properties (Part Number, Description, Material, etc.) that must be filled before check-in completes. That's the form popping up.
-
-Fix (temporary): fill it in and check "don't ask again" if offered, or cancel and do a local save only (File > Save, not Save and Check-In) if your workflow allows deferring check-in.
-Fix (real): ask your Vault admin whether those properties can be pre-populated from a template/iLogic rule so they're already filled by the time you save, or whether the mandatory-field list can be trimmed.
